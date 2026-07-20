@@ -1,0 +1,93 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "customer-churn-ml-system"
+version = "0.1.0"
+description = "Production-style customer churn prediction, explainability, and model-serving system."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Sulav Baral" }
+]
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.34",
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "scikit-learn>=1.6",
+    "xgboost>=3.0",
+    "shap>=0.47",
+    "mlflow>=2.20",
+    "pydantic>=2.10",
+    "pydantic-settings>=2.7",
+    "pandera[pandas]>=0.22",
+    "joblib>=1.4",
+    "streamlit>=1.42",
+    "plotly>=6.0",
+    "python-multipart>=0.0.20",
+    "python-dotenv>=1.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "pytest-cov>=6.0",
+    "httpx>=0.28",
+    "ruff>=0.11",
+    "mypy>=1.15",
+    "pandas-stubs>=2.2",
+    "ipykernel>=6.29",
+    "jupyterlab>=4.3"
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = [
+    "-ra",
+    "--strict-markers",
+    "--strict-config"
+]
+
+[tool.coverage.run]
+source = ["churn_prediction"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+fail_under = 80
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "api", "dashboard"]
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I",
+    "B",
+    "UP",
+    "SIM"
+]
+
+[tool.ruff.lint.per-file-ignores]
+"notebooks/*" = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+check_untyped_defs = true
+ignore_missing_imports = true
