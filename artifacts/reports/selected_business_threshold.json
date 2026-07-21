@@ -1,0 +1,34 @@
+{
+  "selection_basis": "Highest expected net value using out-of-fold training predictions",
+  "business_constraints": {
+    "minimum_recall": 0.0,
+    "maximum_target_rate": 1.0
+  },
+  "assumptions": {
+    "value_horizon_months": 12,
+    "retention_success_rate": 0.25,
+    "contact_cost_per_target": 5.0,
+    "expected_incentive_cost_per_target": 40.0,
+    "total_cost_per_target": 45.0,
+    "gross_margin_rate": 0.7
+  },
+  "selected_metrics": {
+    "threshold": 0.5,
+    "targeted_customers": 2160.0,
+    "target_rate": 0.3833865815,
+    "true_negatives": 3138.0,
+    "false_positives": 1001.0,
+    "false_negatives": 336.0,
+    "true_positives": 1159.0,
+    "precision": 0.5365740741,
+    "recall": 0.7752508361,
+    "total_revenue_at_risk": 1899113.7894270956,
+    "targeted_revenue_at_risk": 1454393.1171118857,
+    "revenue_at_risk_capture_rate": 0.7658272639,
+    "expected_retained_customers": 289.75,
+    "expected_retained_value": 187816.755,
+    "campaign_cost": 97200.0,
+    "net_value": 90616.755,
+    "roi": 0.932271142
+  }
+}
