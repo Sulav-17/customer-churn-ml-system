@@ -6,7 +6,7 @@ import pandas as pd
 import plotly.express as px
 
 from churn_prediction.analysis.profile import build_dataset_profile
-from churn_prediction.config import PROJECT_ROOT, get_settings
+from churn_prediction.core.config import PROJECT_ROOT, get_settings
 from churn_prediction.data.loader import load_customer_data
 
 

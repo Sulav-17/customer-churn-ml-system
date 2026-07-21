@@ -2,14 +2,14 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from churn_prediction.features.build import (
+from churn_prediction.feature_engineering.build import (
     engineer_customer_features,
     prepare_model_data,
 )
-from churn_prediction.features.preprocessor import (
+from churn_prediction.feature_engineering.preprocessor import (
     build_preprocessor,
 )
-from churn_prediction.features.split import split_model_data
+from churn_prediction.feature_engineering.split import split_model_data
 
 
 @pytest.fixture

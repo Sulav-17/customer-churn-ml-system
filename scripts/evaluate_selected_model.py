@@ -7,8 +7,8 @@ from pathlib import Path
 from joblib import dump
 
 from churn_prediction.data.loader import load_customer_data
-from churn_prediction.features.build import prepare_model_data
-from churn_prediction.features.split import split_model_data
+from churn_prediction.feature_engineering.build import prepare_model_data
+from churn_prediction.feature_engineering.split import split_model_data
 from churn_prediction.modelling.compare import (
     calculate_scale_pos_weight,
 )
@@ -40,7 +40,7 @@ def parse_arguments() -> Namespace:
         "--metrics-output",
         type=Path,
         default=Path(
-            "reports/xgboost_test_metrics.json"
+            "artifacts/reports/xgboost_test_metrics.json"
         ),
         help="Location where test metrics will be saved.",
     )
@@ -49,7 +49,7 @@ def parse_arguments() -> Namespace:
         "--model-output",
         type=Path,
         default=Path(
-            "models/xgboost_churn_pipeline.joblib"
+            "artifacts/models/xgboost_churn_pipeline.joblib"
         ),
         help="Location where the trained pipeline will be saved.",
     )

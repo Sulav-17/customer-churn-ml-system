@@ -69,7 +69,13 @@ fail_under = 80
 [tool.ruff]
 line-length = 100
 target-version = "py311"
-src = ["src", "tests", "api", "dashboard"]
+src = [
+    "src",
+    "tests",
+    "scripts",
+    "backend",
+    "frontend",
+]
 
 [tool.ruff.lint]
 select = [

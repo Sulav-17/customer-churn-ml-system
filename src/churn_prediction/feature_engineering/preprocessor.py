@@ -3,7 +3,7 @@ from sklearn.impute import SimpleImputer
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-from churn_prediction.features.build import (
+from churn_prediction.feature_engineering.build import (
     CATEGORICAL_COLUMNS,
     ENGINEERED_NUMERIC_COLUMNS,
     RAW_NUMERIC_COLUMNS,
