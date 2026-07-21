@@ -1,8 +1,0 @@
-README.md
-pyproject.toml
-src/churn_prediction/__init__.py
-src/customer_churn_ml_system.egg-info/PKG-INFO
-src/customer_churn_ml_system.egg-info/SOURCES.txt
-src/customer_churn_ml_system.egg-info/dependency_links.txt
-src/customer_churn_ml_system.egg-info/requires.txt
-src/customer_churn_ml_system.egg-info/top_level.txt
