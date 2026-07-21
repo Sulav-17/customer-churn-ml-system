@@ -1,4 +1,4 @@
-from churn_prediction.config import get_settings
+from churn_prediction.core.config import get_settings
 
 
 def test_default_settings() -> None:

@@ -1,6 +1,6 @@
 import logging
 
-from churn_prediction.config import get_settings
+from churn_prediction.core.config import get_settings
 
 
 def configure_logging() -> None:

@@ -6,8 +6,8 @@ from pathlib import Path
 import pandas as pd
 
 from churn_prediction.data.loader import load_customer_data
-from churn_prediction.features.build import prepare_model_data
-from churn_prediction.features.split import split_model_data
+from churn_prediction.feature_engineering.build import prepare_model_data
+from churn_prediction.feature_engineering.split import split_model_data
 from churn_prediction.modelling.compare import (
     compare_candidate_models,
 )
@@ -33,7 +33,7 @@ def parse_arguments() -> Namespace:
         "--output",
         type=Path,
         default=Path(
-            "reports/model_comparison.csv"
+            "artifacts/reports/model_comparison.csv"
         ),
         help=(
             "Location where the comparison table "

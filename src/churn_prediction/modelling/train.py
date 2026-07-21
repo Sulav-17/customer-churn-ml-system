@@ -5,7 +5,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
 from xgboost import XGBClassifier
 
-from churn_prediction.features.preprocessor import build_preprocessor
+from churn_prediction.feature_engineering.preprocessor import build_preprocessor
 
 
 def build_logistic_regression_pipeline(
