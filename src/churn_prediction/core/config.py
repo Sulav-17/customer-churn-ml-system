@@ -41,7 +41,24 @@ class Settings(BaseSettings):
     artifact_dir: Path = PROJECT_ROOT / "artifacts"
     model_dir: Path = artifact_dir / "models"
     report_dir: Path = artifact_dir / "reports"
+    mlflow_tracking_uri: str = (
+        "sqlite:///artifacts/mlflow/mlflow.db"
+    )
 
+    mlflow_experiment_name: str = (
+        "customer-churn-retention"
+    )
+
+    mlflow_artifact_dir: Path = (
+        PROJECT_ROOT
+        / "artifacts"
+        / "mlflow"
+        / "artifacts"
+    )
+
+    mlflow_registered_model_name: str = (
+        "customer-churn-xgboost"
+    )
 
 @lru_cache
 def get_settings() -> Settings:
