@@ -39,3 +39,6 @@ Thumbs.db
 *.egg-info/
 
 artifacts/models/*.joblib
+
+# Local MLflow database and run artifacts
+artifacts/mlflow/
